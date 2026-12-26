@@ -62,8 +62,8 @@ npm run build:seo  # also writes sitemap.xml and robots.txt
   Enable Google (and Apple) sign-in there, list `mechanics.webart.work` under authorized domains, and deploy the
   shared rules with `npm run rules` from the workspace root.
 - **Images**: the logo, icons and `src/assets/seo/default.jpg` are simple generated placeholders (a gear).
-- **Deploy**: `.github/workflows/deploy.yml` publishes to GitHub Pages with `CNAME` set to `mechanics.webart.work`.
-  The repository itself still has to be created and pushed.
+- **Deploy**: a push to `main` runs `.github/workflows/deploy.yml`, which publishes to GitHub Pages with `CNAME` set to
+  `mechanics.webart.work`.
 
 ## License
 
