@@ -213,3 +213,8 @@ html[data-mode] .ds .ds-textarea {
 		color: var(--accent-foreground);
 	}
 }
+/* The steel link colour is close to the text colour, so links inside a text are underlined. */
+html[data-mode] .ds article :is(p, li) a:not(.ds-btn) {
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+}
