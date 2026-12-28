@@ -32,7 +32,7 @@ const SPLASH_LIMIT_MS = 8000;
 			@if (splash()) {
 				<div class="splash fixed inset-0 z-[100] grid place-items-center bg-bg" role="status" [attr.aria-label]="'Loading…' | t">
 					<div class="flex flex-col items-center gap-5">
-						<img class="size-16 rounded-2xl" src="logo.png" width="64" height="64" alt="" />
+						<img class="size-16 rounded-2xl" src="logo-small.png" width="64" height="64" alt="" />
 						<span class="size-8 animate-spin rounded-full border-[3px] border-line border-t-brand motion-reduce:animate-pulse" aria-hidden="true"></span>
 					</div>
 				</div>

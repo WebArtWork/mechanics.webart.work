@@ -1,8 +1,8 @@
 <header class="z-40 shrink-0 border-b border-line bg-bg md:sticky md:top-0 md:bg-bg/90 md:backdrop-blur">
 	<div class="mx-auto flex h-14 w-full max-w-[72rem] items-center justify-between gap-2 px-2 sm:gap-4 sm:px-6">
 		<div class="flex min-w-0 items-center sm:gap-2.5">
-			<a class="inline-flex size-9 shrink-0 items-center justify-center rounded-lg no-underline sm:size-10" routerLink="/" [attr.aria-label]="'Dashboard' | t">
-				<img class="size-8 rounded-lg" ngSrc="logo.png" width="32" height="32" alt="" priority />
+			<a class="inline-flex size-11 shrink-0 items-center justify-center rounded-lg no-underline" routerLink="/" [attr.aria-label]="'Dashboard' | t">
+				<img class="size-8 rounded-lg" ngSrc="logo-small.png" width="32" height="32" alt="" priority />
 			</a>
 			<span class="truncate text-base font-semibold tracking-tight max-[360px]:hidden">{{ route().pageName | t }}</span>
 		</div>
@@ -23,7 +23,7 @@
 
 		<div class="flex shrink-0 items-center gap-1 sm:gap-2">
 			<button
-				class="ds-btn ds-btn-ghost size-10 !p-0"
+				class="ds-btn ds-btn-ghost size-11 !p-0"
 				type="button"
 				[attr.aria-label]="(sharing.copied() ? 'Link copied' : 'Share this page') | t"
 				[attr.title]="(sharing.copied() ? 'Link copied' : 'Share this page') | t"
@@ -34,7 +34,7 @@
 			<span class="sr-only" role="status">{{ sharing.copied() ? ('Link copied' | t) : '' }}</span>
 
 			<a
-				class="ds-btn ds-btn-outline size-10 overflow-hidden rounded-full !p-0 sm:size-11"
+				class="ds-btn ds-btn-outline size-11 overflow-hidden rounded-full !p-0"
 				routerLink="/profile"
 				[attr.aria-label]="(user() ? 'Your profile' : 'Sign in') | t"
 			>
