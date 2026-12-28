@@ -1,14 +1,14 @@
 /* Workshop: user-selected light and dark palettes. */
 html:not([data-mode='dark']) {
 	color-scheme: light;
-	--background: #f7f5ef;
-	--card: #ffffff;
-	--foreground: #262725;
-	--primary: #a84624;
-	--muted: #ece8de;
-	--muted-foreground: #5f6056;
-	--border: #c7c4b8;
-	--primary-hover: #8b371c;
+	--background: #f2f4f6;
+	--card: #fcfdfe;
+	--foreground: #242d37;
+	--primary: #303a46;
+	--muted: #e0e5eb;
+	--muted-foreground: #505b67;
+	--border: #c7d0da;
+	--primary-hover: #232e3a;
 	--primary-foreground: #ffffff;
 	--radius: 0.375rem;
 	--success: #237247;
@@ -86,15 +86,15 @@ html:not([data-mode='dark']) {
 
 html[data-mode='dark'] {
 	color-scheme: dark;
-	--background: #202120;
-	--card: #2b2d2a;
-	--foreground: #f4f2e9;
-	--primary: #edaa7c;
-	--muted: #363a34;
-	--muted-foreground: #c6c8bb;
-	--border: #6d7567;
-	--primary-hover: #ffc298;
-	--primary-foreground: #202120;
+	--background: #1c242d;
+	--card: #27313c;
+	--foreground: #edf1f4;
+	--primary: #bac7d4;
+	--muted: #34404d;
+	--muted-foreground: #bec8d2;
+	--border: #526372;
+	--primary-hover: #d4dde6;
+	--primary-foreground: #17222e;
 	--radius: 0.375rem;
 	--success: #91d5ae;
 	--warning: #e5c66b;
